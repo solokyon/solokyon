@@ -46,4 +46,4 @@ Oracle Cloud Infrastructure Foundations Associate
 
 ---
 
-[LinkedIn](YOUR_URL) · [Portfolio](YOUR_URL) · [Linktree](YOUR_URL)
+[LinkedIn](www.linkedin.com/in/jeff-lorenz-calunsag) · [Portfolio](YOUR_URL) · [Linktree](YOUR_URL)
