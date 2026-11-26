@@ -7,7 +7,7 @@ I'm interested in software engineering, cloud infrastructure,
 and AI. I tend to pick up several things at once because 
 there's always something else I want to learn.
 
-Outside of tech, I enjoy basketball, running, and chess.
+Outside of tech, I enjoy writing, running, and i've been trying to learn to draw.
 
 ## Currently building
 
