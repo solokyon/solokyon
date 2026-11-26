@@ -1,44 +1,64 @@
 
-# Hi, I'm Jeff.
+# Hey, I'm Jeff.
 
-IT Graduate · Philippines
+`IT Graduate` · `Philippines`
 
-I'm interested in software engineering, cloud infrastructure, 
-and AI. I tend to pick up several things at once because 
-there's always something else I want to learn.
+My interest in technology started with the first PC my brother and I shared growing up. Back then, it was mostly about playing games. Over the years, I became more interested in how computers and software actually work.
 
-Outside of tech, I enjoy writing, running, and i've been trying to learn to draw.
+I'm interested in software engineering, cloud infrastructure, and AI. I enjoy building things that I would personally find useful, and hopefully others would too.
+
+I want to build a career where I can keep learning, work with people I can learn from, and create things I'm genuinely proud of.
+
+---
 
 ## Currently building
 
-**Virace** — *In development*
+### Virace
 
-A personal workspace for capturing thoughts, organizing work,
-and visually exploring connections between ideas.
+![Status](https://img.shields.io/badge/Status-In%20Development-C5D86D?style=flat-square&labelColor=181818)
 
-I'm building it with Go, React, and PostgreSQL while
-experimenting with AI-assisted software development.
+A virtual coworking space for people who enjoy having company while working, without the pressure of having to socialize.
+
+The idea came from my own experience of wanting to work alongside others without necessarily being part of an established friend group. I also wanted a place where I could keep track of my work and look back on the progress I've made.
+
+**Built with:** Go, React, PostgreSQL, and Supabase Auth.
 
 ## Currently learning
 
 | Area | Focus |
 | :--- | :--- |
-| Software Engineering | Go, backend development |
-| Infrastructure | Cloud, Linux, networking |
+| Software Engineering | Go and backend development |
+| Networking | CCNA and network administration |
+| Cloud Computing | Oracle Cloud Infrastructure |
 | Artificial Intelligence | AI agents and orchestration |
 | Computer Science | Data structures and algorithms |
 
 ## Certifications
 
-**Oracle Cloud Infrastructure Certified Foundations Associate**
+**Oracle Cloud Infrastructure Foundations Associate**
 
-Issued November 2026 · Valid until November 2028
+Oracle · November 2026
 
-[Verify credential](https://catalog-education.oracle.com/pls/certview/sharebadge?id=25C5E1180850199569EE9F2FA6FFE81CE9632398D035590B95F1D698F2E2E4DB)
+[![Verify Credential](https://img.shields.io/badge/Verify_Credential-C74634?style=flat-square&logo=oracle&logoColor=white)](https://catalog-education.oracle.com/pls/certview/sharebadge?id=25C5E1180850199569EE9F2FA6FFE81CE9632398D035590B95F1D698F2E2E4DB)
 
-## Get in touch
+## Outside of technology
 
-I'm open to opportunities in software engineering and IT,
-as well as interesting projects to work on.
+I'm into fashion and design, although I'm more of an admirer than a designer. I also enjoy movies, basketball, chess, running, and reading whenever I get the chance.
 
-[LinkedIn](YOUR_URL) · [Email](mailto:YOUR_EMAIL) · [Linktree](YOUR_URL)
+**On my bookshelf**
+
+- The Idiot — Fyodor Dostoevsky *(Currently reading)*
+- Sputnik Sweetheart — Haruki Murakami
+- Kafka on the Shore — Haruki Murakami
+
+Always open to book and movie recommendations.
+
+---
+
+## Elsewhere
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![Letterboxd](https://img.shields.io/badge/Letterboxd-181818?style=for-the-badge&logo=letterboxd&logoColor=white)](YOUR_LETTERBOXD_URL)
+[![Email](https://img.shields.io/badge/Email-181818?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+
+Open to career opportunities, collaborations, and meeting people with similar interests.
