@@ -1,49 +1,44 @@
 
-# Hey, I'm Jeff.
+# Hi, I'm Jeff.
 
-`Philippines` · `IT Graduate` · `Aspiring Forward Deployed Engineer`
+IT Graduate · Philippines
 
-I'm interested in a little bit of everything when it comes to technology.
-I usually have a few things I'm learning at the same time, and probably
-more project ideas than I have time for.
+I'm interested in software engineering, cloud infrastructure, 
+and AI. I tend to pick up several things at once because 
+there's always something else I want to learn.
 
 Outside of tech, I enjoy basketball, running, and chess.
 
 ## Currently building
 
-**Virace**
+**Virace** — *In development*
 
-A workspace for organizing ideas, documenting work, and connecting
-information visually. I'm also experimenting with having multiple AI
-coding agents work together on its development.
+A personal workspace for capturing thoughts, organizing work,
+and visually exploring connections between ideas.
 
-`Go` `React` `PostgreSQL` `Supabase Auth`
+I'm building it with Go, React, and PostgreSQL while
+experimenting with AI-assisted software development.
 
 ## Currently learning
 
-- Go and backend engineering
-- Computer networking (CCNA)
-- Cloud infrastructure
-- AI agents and orchestration
-- Data structures and algorithms
+| Area | Focus |
+| :--- | :--- |
+| Software Engineering | Go, backend development |
+| Infrastructure | Cloud, Linux, networking |
+| Artificial Intelligence | AI agents and orchestration |
+| Computer Science | Data structures and algorithms |
 
-## Languages & tools
+## Certifications
 
-<img src="https://skillicons.dev/icons?i=go,py,dart,ts,react,flutter,postgres,docker,linux,git&theme=dark" />
+**Oracle Cloud Infrastructure Certified Foundations Associate**
 
-## Cloud
+Issued November 2026 · Valid until November 2028
 
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-181818?style=flat-square&logo=oracle&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-181818?style=flat-square&logo=amazonwebservices&logoColor=white)
+[Verify credential](https://catalog-education.oracle.com/pls/certview/sharebadge?id=25C5E1180850199569EE9F2FA6FFE81CE9632398D035590B95F1D698F2E2E4DB)
 
-Oracle Cloud Infrastructure Foundations Associate
+## Get in touch
 
-## GitHub activity
+I'm open to opportunities in software engineering and IT,
+as well as interesting projects to work on.
 
-<img src="https://github-readme-stats.vercel.app/api?username=solokyon&show_icons=true&theme=transparent&hide_border=true&hide_title=true" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=solokyon&layout=compact&theme=transparent&hide_border=true" />
-
----
-
-[LinkedIn](www.linkedin.com/in/jeff-lorenz-calunsag) · [Portfolio](YOUR_URL) · [Linktree](YOUR_URL)
+[LinkedIn](YOUR_URL) · [Email](mailto:YOUR_EMAIL) · [Linktree](YOUR_URL)
