@@ -57,8 +57,8 @@ Always open to book and movie recommendations.
 
 ## Elsewhere
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Letterboxd](https://img.shields.io/badge/Letterboxd-181818?style=for-the-badge&logo=letterboxd&logoColor=white)](YOUR_LETTERBOXD_URL)
-[![Email](https://img.shields.io/badge/Email-181818?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeff-lorenz-calunsag/app)
+[![Letterboxd](https://img.shields.io/badge/Letterboxd-181818?style=for-the-badge&logo=letterboxd&logoColor=white)](https://letterboxd.com/monagirl/)
+[![Email](https://img.shields.io/badge/Email-181818?style=for-the-badge&logo=gmail&logoColor=white)](mailto:calunsagjeff2002@gmail.com)
 
 Open to career opportunities, collaborations, and meeting people with similar interests.
