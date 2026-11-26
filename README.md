@@ -40,9 +40,9 @@ Oracle Cloud Infrastructure Foundations Associate
 
 ## GitHub activity
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&hide_title=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=solokyon&show_icons=true&theme=transparent&hide_border=true&hide_title=true" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=solokyon&layout=compact&theme=transparent&hide_border=true" />
 
 ---
 
