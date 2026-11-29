@@ -13,7 +13,7 @@ I want to build a career where I can keep learning, work with people I can learn
 
 ## Currently building
 
-### Virace
+### Oddspace
 
 ![Status](https://img.shields.io/badge/Status-In%20Development-C5D86D?style=flat-square&labelColor=181818)
 
